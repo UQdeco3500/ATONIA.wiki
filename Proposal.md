@@ -29,18 +29,14 @@ https://github.com/UQdeco3500/ATONIA/blob/master/DECO3500%20Presentation.pdf
 - Social Pressure: Seeing friends' sleep goals and times might inadvertently create peer pressure to conform, adding to anxiety or stress.
 
 5. Shared Preferred White Noise:
-- Copyright Issues: Even if music is from a library, ensure rights for distribution and sharing.
+- ``Copyright Issues: Even if music is from a library, ensure rights for distribution and sharing.
 - Misrepresentation: Users might assume certain sounds or music have therapeutic value when they might not.
 
-6. Medals Based on Usage:
-- Overuse and Competitive Behavior: Encouraging frequent use might push users to use the app more than necessary, leading to dependence or competitive behavior among friends.
-- Exclusion: Users who don't earn medals might feel left out or that they’re underachieving, exacerbating feelings of inadequacy.
-
-7. User's Info:
+6. User's Info:
 - Data Security: Storing personal data, especially related to health, demands high security standards. Data breaches can expose sensitive information.
 - Informed Consent: Users should fully understand what data is being collected and how it’s being used.
 
-8. Unity Simulation (Scenarios in bedroom/office):
+7. Unity Simulation (Scenarios in bedroom/office):
 - Realism vs. Fiction: Simulating real-world scenarios can blur the line between reality and fiction, potentially misleading users about the efficacy of the app.
 - Emotional Impact: If the simulated environment is too realistic, it might trigger emotional responses, especially in users with traumatic memories associated with similar environments.
 
