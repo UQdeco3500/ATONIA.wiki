@@ -1,6 +1,6 @@
 
 ### Reference ###
-```
+
 [1] [https://dl.acm.org/doi/abs/10.1145/2858036.2858437](https://dl.acm.org/doi/abs/10.1145/2858036.2858437)
 
 [2] S. Rodgers, B. Maloney, B. Ploderer, and M. Brereton, “Managing stress, sleep and technologies: an exploratory study of Australian university students,” in Proceedings of the 28th Australian Conference on Computer-Human Interaction - OzCHI ’16, Launceston, Tasmania, Australia: ACM Press, 2016, pp. 526–530. doi: 10.1145/3010915.3010961.
@@ -20,4 +20,3 @@
 [9] K. Karlgren, B. Brown, and D. McMillan, ‘From Self-Tracking to Sleep-Hacking: Online Collaboration on Changing Sleep’, Proc. ACM Hum.-Comput. Interact., vol. 6, no. CSCW2, pp. 1–26, Nov. 2022, doi: 10.1145/3555630.
 
 [10] S. Jeon, A. Paul, S. H. Son, and Y. Eun, ‘Sleep Position Management System for Enhancing Sleep Quality using Wearable Devices’, in Proceedings of the 16th ACM Conference on Embedded Networked Sensor Systems, Shenzhen China: ACM, Nov. 2018, pp. 365–366. doi: 10.1145/3274783.3275185.
-```
