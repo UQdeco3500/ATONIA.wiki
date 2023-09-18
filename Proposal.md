@@ -13,6 +13,7 @@ https://github.com/UQdeco3500/ATONIA/blob/master/DECO3500%20Presentation.pdf
 ![](https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Atonia%20-%20Ethical_disclaimer_Frame%203.jpg)
 
 ### Ethical implications ###
+
 1. Wearable Device App : 
 - Invasion of Privacy: Collecting data on when a user sleeps or attempts to sleep might be considered invasive.
 - Over-reliance: Users might become dependent on the app, potentially undermining their natural ability to cope with anxiety and stress.
@@ -28,9 +29,9 @@ https://github.com/UQdeco3500/ATONIA/blob/master/DECO3500%20Presentation.pdf
 - Privacy Concerns: Making a user's sleep habits visible to friends can be a significant breach of privacy.
 - Social Pressure: Seeing friends' sleep goals and times might inadvertently create peer pressure to conform, adding to anxiety or stress.
 
-5. Shared Preferred White Noise:
-- ``Copyright Issues: Even if music is from a library, ensure rights for distribution and sharing.``
-- Misrepresentation: Users might assume certain sounds or music have therapeutic value when they might not.
+``5. Shared Preferred White Noise:
+- Copyright Issues: Even if music is from a library, ensure rights for distribution and sharing.
+- Misrepresentation: Users might assume certain sounds or music have therapeutic value when they might not.``
 
 6. User's Info:
 - Data Security: Storing personal data, especially related to health, demands high security standards. Data breaches can expose sensitive information.
