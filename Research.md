@@ -44,7 +44,7 @@ To conclude, the papers synthesis argues that addressing sleep problems in unive
 ```
 [11] B. J. Himes et al., "The Effect of Beat Frequency Vibration on Sleep Latency and Neural Complexity: A Pilot Study," in IEEE Transactions on Neural Systems and Rehabilitation Engineering, vol. 29, pp. 872-883, 2021, doi: 10.1109/TNSRE.2021.3076983.
 ```
-```
+
 ## Primary data ##
 ### Interview ###
 
