@@ -40,3 +40,7 @@ To conclude, the papers synthesis argues that addressing sleep problems in unive
 [10] S. Jeon, A. Paul, S. H. Son, and Y. Eun, ‘Sleep Position Management System for Enhancing Sleep Quality using Wearable Devices’, in Proceedings of the 16th ACM Conference on Embedded Networked Sensor Systems, Shenzhen China: ACM, Nov. 2018, pp. 365–366. doi: 10.1145/3274783.3275185.
 ```
 ```
+[11] B. J. Himes et al., "The Effect of Beat Frequency Vibration on Sleep Latency and Neural Complexity: A Pilot Study," in IEEE Transactions on Neural Systems and Rehabilitation Engineering, vol. 29, pp. 872-883, 2021, doi: 10.1109/TNSRE.2021.3076983.
+```
+```
+
