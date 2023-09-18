@@ -6,7 +6,7 @@ Using wearables, mobile applications, and digital platforms has also been shown 
 
 As a result of the variety of factors that influence sleep disorders, from academic stress to irregular schedules to social dynamics and lifestyle choices, they present a significant challenge. When trying to address these problems with a one-size-fits-all approach, significant and lasting results are rarely achieved.
 
-To conclude, the paper synthesis argues that addressing sleep problems in university students requires a holistic and adaptable approach that takes into consideration academic, social, and technological factors. Individual differences must be acknowledged, evidence-based methodologies must be incorporated, and various factors contributing to sleep health must be considered. In our research, we aim to provide university students with user-centric solutions that enable them to achieve healthy sleep habits and overall well-being.
+To conclude, the papers synthesis argues that addressing sleep problems in university students requires a holistic and adaptable approach that takes into consideration academic, social, and technological factors. Individual differences must be acknowledged, evidence-based methodologies must be incorporated, and various factors contributing to sleep health must be considered. In our research, we aim to provide university students with user-centric solutions that enable them to achieve healthy sleep habits and overall well-being.
 
 ### Reference ###
 ```
