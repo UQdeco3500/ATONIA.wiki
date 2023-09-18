@@ -3,6 +3,11 @@
 A series of research papers on sleep problems shows a complex landscape of successes and failures in addressing this crucial issue. The synthesis of these papers provides a comprehensive comprehension of the factors contributing to sleep problems. It highlights various design approaches to using technologies and considerations for enhancing sleep health among this population.
 
 Using wearables, mobile applications, and digital platforms has also been shown to be effective in reducing sleep problems among university students in previous research.As a result of this study, sleep patterns were captured, personalised insights were provided, and improved sleep hygiene was promoted. Through these interventions, awareness was raised, behavior modification was facilitated, and ultimately sleep quality was improved.
+
+As a result of the variety of factors that influence sleep disorders, from academic stress to irregular schedules to social dynamics and lifestyle choices, they present a significant challenge. When trying to address these problems with a one-size-fits-all approach, significant and lasting results are rarely achieved.
+
+To conclude, the paper synthesis argues that addressing sleep problems in university students requires a holistic and adaptable approach that takes into consideration academic, social, and technological factors. Individual differences must be acknowledged, evidence-based methodologies must be incorporated, and various factors contributing to sleep health must be considered. In our research, we aim to provide university students with user-centric solutions that enable them to achieve healthy sleep habits and overall well-being.
+
 ### Reference ###
 ```
 [1] G. Mark, Y. D. of I. Wang, M. Niiya, and S. Reich, “Sleep Debt in Student Life: Online Attention Focus, Facebook, and Mood,” in Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems, in CHI ’16. New York, NY, USA: Association for Computing Machinery, May 2016, pp. 5517–5528. doi: 10.1145/2858036.2858437.
