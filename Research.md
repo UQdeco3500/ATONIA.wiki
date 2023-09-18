@@ -1,6 +1,8 @@
 ## Academic research ##
 
 A series of research papers on sleep problems shows a complex landscape of successes and failures in addressing this crucial issue. The synthesis of these papers provides a comprehensive comprehension of the factors contributing to sleep problems. It highlights various design approaches to using technologies and considerations for enhancing sleep health among this population.
+
+Using wearables, mobile applications, and digital platforms has also been shown to be effective in reducing sleep problems among university students in previous research.
 ### Reference ###
 ```
 [1] G. Mark, Y. D. of I. Wang, M. Niiya, and S. Reich, “Sleep Debt in Student Life: Online Attention Focus, Facebook, and Mood,” in Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems, in CHI ’16. New York, NY, USA: Association for Computing Machinery, May 2016, pp. 5517–5528. doi: 10.1145/2858036.2858437.
