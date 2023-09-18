@@ -1,6 +1,6 @@
 ## Academic research ##
 
-A series of research papers on sleep problems shows a complex landscape of successes and failures in addressing this crucial issue. The synthesis of [1][2] provides a comprehensive comprehension of the factors contributing to university students' sleep problems. In [3], highlights various design approaches to using technologies and considerations for enhancing sleep health among this population.
+A series of research papers on sleep problems shows a complex landscape of successes and failures in addressing this crucial issue. The synthesis of [1][2],provide a comprehensive comprehension of the factors contributing to university students' sleep problems. In [3], highlights various design approaches to using technologies and considerations for enhancing sleep health among this population.
 
 Using wearables, mobile applications, and digital platforms has also been shown to be effective in reducing sleep problems among university students in previous research[4][5][8].As a result of this study, sleep patterns were captured, personalised insights were provided, and improved sleep hygiene was promoted. Through these interventions, awareness was raised, behavior modification was facilitated, and ultimately sleep quality was improved.
 
