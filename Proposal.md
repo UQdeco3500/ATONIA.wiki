@@ -7,7 +7,7 @@ https://github.com/UQdeco3500/ATONIA/blob/master/DECO3500%20Presentation.pdf
 <img width="1542" alt="Screenshot 2023-09-19 at 01 32 42" src="https://github.com/UQdeco3500/ATONIA/assets/86394575/d6e2474e-a531-4d5c-bb10-457a279dae99">
 <img width="1536" alt="Screenshot 2023-09-19 at 01 32 55" src="https://github.com/UQdeco3500/ATONIA/assets/86394575/5f4b8990-c666-4779-9550-005a2d682715">
 
-## Ethical consideration ##
+# Ethical consideration #
 
 ### Ethical disclaimer ### 
 ![](https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Atonia%20-%20Ethical_disclaimer_Frame%203.jpg)
