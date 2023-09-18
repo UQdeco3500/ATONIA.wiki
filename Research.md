@@ -1,7 +1,7 @@
 
 ### Reference ###
 ```
-[1] [G. Mark, Y. D. of I. Wang, M. Niiya, and S. Reich, “Sleep Debt in Student Life: Online Attention Focus, Facebook, and Mood,” in Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems, in CHI ’16. New York, NY, USA: Association for Computing Machinery, May 2016, pp. 5517–5528. doi: 10.1145/2858036.2858437.](G. Mark, Y. D. of I. Wang, M. Niiya, and S. Reich, “Sleep Debt in Student Life: Online Attention Focus, Facebook, and Mood,” in Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems, in CHI ’16. New York, NY, USA: Association for Computing Machinery, May 2016, pp. 5517–5528. doi: 10.1145/2858036.2858437.)
+[1] [https://dl.acm.org/doi/abs/10.1145/2858036.2858437](https://dl.acm.org/doi/abs/10.1145/2858036.2858437)
 
 [2] S. Rodgers, B. Maloney, B. Ploderer, and M. Brereton, “Managing stress, sleep and technologies: an exploratory study of Australian university students,” in Proceedings of the 28th Australian Conference on Computer-Human Interaction - OzCHI ’16, Launceston, Tasmania, Australia: ACM Press, 2016, pp. 526–530. doi: 10.1145/3010915.3010961.
 
