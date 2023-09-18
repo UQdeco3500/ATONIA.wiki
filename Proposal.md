@@ -29,9 +29,9 @@ https://github.com/UQdeco3500/ATONIA/blob/master/DECO3500%20Presentation.pdf
 - Privacy Concerns: Making a user's sleep habits visible to friends can be a significant breach of privacy.
 - Social Pressure: Seeing friends' sleep goals and times might inadvertently create peer pressure to conform, adding to anxiety or stress.
 
-``5. Shared Preferred White Noise:
+`` 5. Shared Preferred White Noise:
 - Copyright Issues: Even if music is from a library, ensure rights for distribution and sharing.
-- Misrepresentation: Users might assume certain sounds or music have therapeutic value when they might not.``
+- Misrepresentation: Users might assume certain sounds or music have therapeutic value when they might not. ``
 
 6. User's Info:
 - Data Security: Storing personal data, especially related to health, demands high security standards. Data breaches can expose sensitive information.
