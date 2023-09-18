@@ -41,6 +41,17 @@ To conclude, the papers synthesis argues that addressing sleep problems in unive
 
 ## Primary data ##
 ### Interview ###
+
+#### Questions ####
+
+1. Could you describe your typical sleep routine on both weekdays and weekends? How many hours of sleep do you aim for each night? Do you have these sleep aims? 
+2. Could you describe your best/worst sleeping experiences you have had from last week?
+3. What are some factors that affect your sleep quality?
+4. Have you used any technology to improve your sleep quality? Do you like it? Why?
+5. Do you currently have any issues with your sleep? If so, how does it impact you? Could you please tell me a story about it?
+6. Do you live alone or with others? Do you share a bedroom with your roommate? How do these factors affect your sleep quality?
+7. Do you have any specific bedroom decorations or arrangements that you believe might contribute to your sleep quality? 
+
 [1] https://github.com/UQdeco3500/ATONIA/blob/master/Interview%20and%20analyse.docx
 [2] https://github.com/UQdeco3500/ATONIA/blob/master/Interview_Olivia.pdf
 [3] https://github.com/UQdeco3500/ATONIA/blob/master/Interview%20Script_Yushan.docx
