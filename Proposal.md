@@ -29,7 +29,7 @@ https://github.com/UQdeco3500/ATONIA/blob/master/DECO3500%20Presentation.pdf
 - Social Pressure: Seeing friends' sleep goals and times might inadvertently create peer pressure to conform, adding to anxiety or stress.
 
 5. Shared Preferred White Noise:
-- ``Copyright Issues: Even if music is from a library, ensure rights for distribution and sharing.
+- ``Copyright Issues: Even if music is from a library, ensure rights for distribution and sharing.``
 - Misrepresentation: Users might assume certain sounds or music have therapeutic value when they might not.
 
 6. User's Info:
