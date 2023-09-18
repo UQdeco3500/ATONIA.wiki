@@ -19,11 +19,10 @@ https://github.com/UQdeco3500/ATONIA/blob/master/DECO3500%20Presentation.pdf
 
 2. Sleep Time Reminder:
 - Added Stress: Regular reminders might inadvertently add to a user's stress, especially if they’re struggling with insomnia.
-- Play White Noise and Vibration:
 
-3. Safety Concerns: 
-There is a potential for misuse or overuse that could lead to health issues, like prolonged exposure to loud white noise potentially affecting hearing.
-- Unintended Interruptions: If the device vibrates or plays noise based on detected movement, it might misread situations and activate at inappropriate times.
+3. Play White Noise and Vibration:
+- **Safety Concerns**:There is a potential for misuse or overuse that could lead to health issues, like prolonged exposure to loud white noise potentially affecting hearing.
+- **Unintended Interruptions**: If the device vibrates or plays noise based on detected movement, it might misread situations and activate at inappropriate times.
 
 4. Notifications & Friends' Status:
 - Privacy Concerns: Making a user's sleep habits visible to friends can be a significant breach of privacy.
