@@ -9,6 +9,11 @@ https://github.com/UQdeco3500/ATONIA/blob/master/DECO3500%20Presentation.pdf
 
 ## Ethical consideration ##
 
-Ethical disclaimer 
+### Ethical disclaimer ### 
 ![](https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Atonia%20-%20Ethical_disclaimer_Frame%203.jpg)
+
+### Ethical implications ###
+1. Wearable Device App : 
+- **Invasion of Privacy**: Collecting data on when a user sleeps or attempts to sleep might be considered invasive.
+- **Over-reliance**: Users might become dependent on the app, potentially undermining their natural ability to cope with anxiety and stress.
 
