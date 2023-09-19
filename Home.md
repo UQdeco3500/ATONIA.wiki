@@ -3,15 +3,21 @@
 
 **Team Domain:** Better sleep for university students
 
+## Link to Design Process Overview
+wiki link: 
+https://github.com/UQdeco3500/template/wiki/Design_Process
+
 ## Link To Project Proposal
 
-link to wiki page here containing proposal slides
+link to wiki page here containing proposal slide (i.e. Week 6 presentation slide)
 
 https://github.com/UQdeco3500/ATONIA/wiki/Proposal
+
 
 ## Link to Design Process Overview
 
 https://github.com/UQdeco3500/template/wiki/Design_Process
+
 
 ## Link to Working Prototype, Promotional Material, and Documentation
 
