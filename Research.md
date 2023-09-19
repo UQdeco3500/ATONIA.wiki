@@ -95,7 +95,7 @@ To conclude, the papers synthesis argues that addressing sleep problems in unive
 - Exercise
 - Enough sleep time
 - Appropriate temperature
-- Some calm music
+- Some calm music
 - Follow the calming bedtime routine.
 - Comfortable mattress and pillows
 - Control over the sleep environment
@@ -107,16 +107,13 @@ To conclude, the papers synthesis argues that addressing sleep problems in unive
 - Stress and anxiety (mainly due to academic index e.g. presentation and exams and deadlines…)
 - Get excited before falling asleep
 - Late exercise
-- Inappropriate temperature
+- Inappropriate room temperature
 - Too much screen time
 - Poor time management
-- Noise
 - Stay up to late
-- Poor sleeping environment (e.g. noise made by roommates/neighbours, sometimes from partners)
 - Light
 - Caffeine
 - Worry about unfinished tasks or tasks to do tomorrows – keeps user awake when they need to/want to fall asleep
-- Feel unwell (physical factors)
 - Roommate’s different living habits
 
 **Technology**: 
@@ -147,13 +144,13 @@ To conclude, the papers synthesis argues that addressing sleep problems in unive
 
 **Other activities that can disrupt normal sleep**
 - Check-in feature where users can set their sleep goals for each day, and they can see how you're doing each month
-- Reward mechanisms for motivation
-- Meditation courses
-- Some diet tips
-- White noises
-- Monitoring heart rate and breathing
-- Monitor sleep stages and status
-- Awakening alarms that awake user gently
+- Reward mechanisms for motivation
+- Meditation courses
+- Some diet tips
+- White noises
+- Monitoring heart rate and breathing
+- Monitor sleep stages and status
+- Awakening alarms that awake user gently
 
 ### E. Summary ###
 In conclusion, students aim for 7-9 hours of restful sleep nightly, defined by instant sleep onset, feeling rejuvenated the next day, and deep, prolonged sleep. However, challenges such as difficulty in falling asleep, anxiety, inconsistent sleep schedules, and disrupted sleep patterns adversely affect their productivity and mood. Factors contributing to these issues encompass academic stress, screen exposure, suboptimal environments, and emotional shifts, among others. Yet, sleep quality can be enhanced through a quiet, stress-free environment, regular exercise, a calming bedtime routine, and a comfortable sleep setting. Technological aids like sleep trackers, meditation apps, and white noise machines have proven beneficial. Living conditions and bedroom ambiance, including noise control and lighting, significantly influence sleep quality. Hence, the design project aims to incorporate features like sleep monitoring, disruptions recording, goal setting, and gentle awakening to cater to these needs and improve students' sleep experiences.
