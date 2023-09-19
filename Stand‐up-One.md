@@ -52,6 +52,59 @@ When the stop button is clicked, the device will prompt the user to confirm whet
 > Figure 5: The page of user feedback <br/> Figure 6: The page of system response 
 
 ----
+### Friends ###
+The "Friends" feature is intended to help users form greater social relationships with others through increasing their sleep quality. These interactions include things like urging friends to go to bed before a certain hour, exchanging white noise, and awarding medals.
+
+As illustrated in Figure 6, the screen displays the friend's name, online status, and set sleep time.
+
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Eva/Friends1.png" width=20% height =20%>
+
+> Figure 6. Main page of “Friends”
+
+The user is currently online. When a user swipes left, two icons appear: one to remind friends to sleep and one to delete friends. (Figure 7) 
+
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Eva/Friends2.png" width=40% height =40%>
+
+> Figure 7. Features display
+
+Once user have made choices, the confirmation box will double check users’ decision. (Figure 8)
+
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Eva/Friends4.png" width=40% height =40%>
+
+> Figure 8. Confirmation boxes
+
+When users swipe right, they can share valuable white noise and medals with their friends. 
+
+If the friend's status is "Do Not Disturb," the user will be unable to perform all the actions. (Figure 9 and 10)
+
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Eva/Friends3.png" width=40% height =40%>
+
+> Figure 9. The sharing feature
+
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Eva/Friends5.png" width=20% height =20%>
+
+> Figure 10. Options of sharing
+
+----
+
+### Time Setting ###
+To give customers flexibility and alleviate tension before bed, we will give them the ability to choose their own sleep time, music play, and vibration end time to assist them go asleep more easily. (Figure 11)
+
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Eva/TS1.png" width=20% height =20%>
+
+> Figure 11. The menu of time setting
+
+Users can choose whether to share the related time based on their regular rest schedules. If the status is not shared, it implies "not disturbed," and the user's information is not visible to others. (Figure 12 and 13)
+
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Eva/TS2.png" width=50% height =50%>
+
+> Figure 12. Time setting pages
+
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Eva/TS3.png" width=20% height =20%>
+
+> Figure 13. Sharing confirmation box
+
+
 
 
 
