@@ -104,6 +104,49 @@ Users can choose whether to share the related time based on their regular rest s
 
 > Figure 13. Sharing confirmation box
 
+----
+
+## Evaluation Plan ##
+
+**Objective**:
+
+The objective of this user evaluation plan is to collect valuable feedback from target users regarding the prototype, utilizing the 
+"Thinking Aloud" and "Heuristic Evaluation" methods. The feedback will inform iterative design improvements to enhance the prototype's usability and functionality.
+
+**Duration**:
+
+The evaluation will take place over a period of three weeks, from Week 10 to Week 12.
+
+**Participants**:
+
+We will involve a diverse group of target users representing the intended audience of the product. Participants will be recruited according to the following criteria: 
+
+(1) University students 
+
+(2) Willing to improve their sleep quality
+
+**Methodologies**:
+
+- Thinking Aloud Method:
+Each participant will be asked to perform a set of predetermined tasks while verbalizing their thoughts, observations, and opinions throughout the process. The facilitator will record the session, taking note of user interactions, difficulties, and suggestions.
+
+- Heuristic Evaluation:
+Experts in usability and interface design will evaluate the prototype against a set of predefined usability heuristics (e.g., Nielsen's 10 heuristics. The evaluators will independently assess the prototype, identifying usability issues and providing recommendations for improvement.
+
+**Preparation**:
+
+- Task Scenarios:
+
+Develop a set of realistic task scenarios that align with the primary objectives of the prototype. These scenarios will guide the participants during the evaluation.
+
+- Usability Heuristics:
+
+Familiarize the evaluators with the chosen set of usability heuristics and guidelines for consistent evaluation.
+
+- Prototype and Evaluation Environment:
+
+Ensure the prototype is ready for testing and set up a suitable environment for the evaluation sessions, including any necessary equipment or software.The testing session structures will be discussed aVer the Wed contact of Week 9.
+
 
 
 
