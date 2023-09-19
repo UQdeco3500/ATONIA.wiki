@@ -128,9 +128,11 @@ We will involve a diverse group of target users representing the intended audien
 **Methodologies**:
 
 - Thinking Aloud Method:
+
 Each participant will be asked to perform a set of predetermined tasks while verbalizing their thoughts, observations, and opinions throughout the process. The facilitator will record the session, taking note of user interactions, difficulties, and suggestions.
 
 - Heuristic Evaluation:
+
 Experts in usability and interface design will evaluate the prototype against a set of predefined usability heuristics (e.g., Nielsen's 10 heuristics. The evaluators will independently assess the prototype, identifying usability issues and providing recommendations for improvement.
 
 **Preparation**:
