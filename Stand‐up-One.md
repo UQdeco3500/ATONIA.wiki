@@ -21,10 +21,33 @@
 
 ----
 ## Non-functional prototypes ##
+Figma Link: https://www.figma.com/file/1XiNG8NtvyOCVESspgLktn/DECO3500?type=design&node-id=0-1&mode=design&t=OQ5Ny6biHNP7vCMb-0
 
 ### Record Sleep ###
-The main page for the user to start the soothing experience; the user can click on the “sleep button” to start the function.
-![](https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Olive/Screenshot%202023-09-20%20at%2000.36.36.png)
+The main page for the user to start the soothing experience; the user can click on the “sleep button” to start the function.The user can set a sleep alarm to establish a consistent sleep schedule.
+
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Olive/User_1.png" width=20% height =20%>
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Olive/User_2.png" width=20% height =20%>
+
+----
+### Minimal Viable Product ###
+
+Vibrations and white noise are played when the device is positioned in sleep mode to help the user fall asleep faster. Music can also be turned off if necessary.
+
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Olive/Main_1.png" width=20% height =20%>
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Olive/Main_2.png" width=20% height =20%>
+
+When the stop button is clicked, the device will prompt the user to confirm whether they want to end the sleep, therefore preventing accidental button presses. After exiting sleep mode, the device will record the number of times the user sleeps to help users earn badges.
+
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Olive/Main_3.png" width=20% height =20%>
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Olive/Main_4.png" width=20% height =20%>
+
+----
+
+
+
+
+
 
 
 
