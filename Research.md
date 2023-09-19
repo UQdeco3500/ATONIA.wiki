@@ -42,7 +42,7 @@ To conclude, the papers synthesis argues that addressing sleep problems in unive
 
 ## Interview ##
 
-### Questions ###
+### a.Questions ###
 
 1. Could you describe your typical sleep routine on both weekdays and weekends? How many hours of sleep do you aim for each night? Do you have these sleep aims? 
 2. Could you describe your best/worst sleeping experiences you have had from last week?
@@ -52,7 +52,7 @@ To conclude, the papers synthesis argues that addressing sleep problems in unive
 6. Do you live alone or with others? Do you share a bedroom with your roommate? How do these factors affect your sleep quality?
 7. Do you have any specific bedroom decorations or arrangements that you believe might contribute to your sleep quality? 
 
-### Transcripts ###
+### b.Transcripts ###
 > - https://github.com/UQdeco3500/ATONIA/blob/master/Interview%20and%20analyse.docx
 > - https://github.com/UQdeco3500/ATONIA/blob/master/Interview%20Script_Yushan.docx
 > - https://github.com/UQdeco3500/ATONIA/blob/master/Interview_Olivia.pdf 
@@ -68,7 +68,100 @@ To conclude, the papers synthesis argues that addressing sleep problems in unive
 <img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Interview_highlights/Screenshot%202023-09-19%20at%2014.28.38.png" width=25% height=25%>
 <img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Interview_highlights/Screenshot%202023-09-19%20at%2014.30.10.png" width=25% height=25%>
 <img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Interview_highlights/Screenshot%202023-09-19%20at%2014.30.17.png" width=25% height=25%>
-<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Interview_highlights/Screenshot%202023-09-19%20at%2014.30.24.png" width=25% height=25%>
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Interview_highlights/Screenshot%202023-09-19%20at%2014.30.24.png" width=25% height =100%>
+
+### c.Finding ###
+
+1.**Sleep routine**: Most students want to have seven - nine hours or more of sleep per night.
+
+<br />**The definition of good sleep**:
+
+- Fall asleep immediately
+- Feel refreshed the next day
+- Sleep deeply
+- Long sleep time
+ 
+**Main sleep issues**
+- Hard to fall asleep
+- Feel anxious and can’t calm down
+-       Can’t get enough sleep
+-       Wake up multiple times throughout the night – can’t stay sleep
+-       Feel exhausted the next day
+-       feeling fatigued and less focused the next day
+-       can’t maintain consistent sleep schedule
+-       the sleep affected the focus, productivity and overall mood
+-       keep dreaming and have more dreams
+-       Anxiety
+Factors contributed to sleep quality:
+-       Quiet environment
+-       No stress
+-       Exercise
+-       Enough sleep time
+-       Appropriate temperature
+-       A book
+-       Some calm music
+-       Follow the calming bedtime routine.
+-       Comfortable mattress and pillows
+-       Control over the sleep environment
+-       Get relax.
+-       Amount I sleep per night
+-       level of tiredness
+-       sound and bedding stuff.
+-       Get a sense of security
+ 
+Factors causing sleep issues: 
+·      Stress and anxiety (mainly due to academic index e.g. presentation and exams and deadlines…)
+·      Get excited before falling asleep
+·      Late exercise
+·      A strong emotional shift
+·      Inappropriate temperature
+·      Too much screen time
+·      Poor time management
+·      Can’t have enough sleep time
+·      Noise
+·      Excess energy
+·      Stay up late
+·      poor sleeping environment (e.g. noise made by roommates/neighbours, sometimes from partners)
+·      Light
+·      Caffeine
+·      Worry about unfinished tasks or tasks to do tomorrows – keeps user awake when they need to/want to fall asleep
+·      Feel unwell (physical factors)
+·      Roommate’s different living habits
+Technology: 
+·      sleep tracker (wearable) – “helpful in monitoring my sleep patterns and identifying areas for improvement”
+·      white noise machines – deal with other noise
+·      sleep tracking app – “give me insights about my sleep patterns and helps me adjust my routine.”
+·      an app that can wake you up gently
+·      meditation app - shifting of focus to calm down, and adjusting your breath to a more regular and slower pace.
+·      therapeutic sleep music
+·      thunder, rain, and water sounds (Some stable, consistent sounds)
+Living patterns: 
+·      Live alone – quiet
+·      Have my own bedroom/sleep alone
+·      Live with partner/roommates - Sometimes it relaxes the mood, and sometimes it negatively affects sleep (e.g., because of different living habits and noises)
+ 
+Bedroom decoration: 
+Visually relaxing – lighting modification
+Relaxation to the touch – soft pillows, calming posters…
+blackout curtains
+Natural light/sunshine
+Aurora projection lamp with white noise
+Bed curtain (blocks out the light)
+ 
+Wanted features:
+-       record the time user fall asleep and wake up each day, the duration, and then it can create something like a weekly report.
+-       record any unexpected occurrences during sleep, like waking up due to temperature, being disturbed by snoring, getting up at night... and other activities that can disrupt normal sleep
+-       check-in feature where users can set their sleep goals for each day, and they can see how you're doing each month
+-       reward mechanisms for motivation
+-       meditation courses
+-       some diet tips
+-       White noises
+-       Monitoring heart rate and breathing
+-       monitor sleep stages and status
+-       awakening alarms that awake user gently
+
+
+
 
  
 
