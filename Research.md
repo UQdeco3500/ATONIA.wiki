@@ -99,18 +99,10 @@ In summary, these published documents showcase most contemporary Australian univ
 - The sleep affected the focus, productivity and overall mood
 
 **Factors contributed to sleep quality**:
-- Quiet environment
-- No stress
-- Exercise
+- Daily activity (e.g.Exercise,Level of tiredness)
 - Enough sleep time
-- Appropriate temperature
+- Sleep environment (e.g.Appropriate temperature,Comfortable mattress and pillows,Quiet)
 - Some calm music
-- Follow the calming bedtime routine.
-- Comfortable mattress and pillows
-- Control over the sleep environment
-- Get relax.
-- Amount I sleep per night
-- Level of tiredness
  
 **Factors causing sleep issues**: 
 - Stress and anxiety (mainly due to academic index e.g. presentation and exams and deadlines…)
