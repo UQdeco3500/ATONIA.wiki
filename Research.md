@@ -41,9 +41,9 @@ In another research conducted in one Australian university, researchers reported
 
 In summary, these published documents showcase most contemporary Australian university students experience poor sleep quality, their perceptions of it and some reasons for their difficulty in falling asleep. This gives us more insights about our domain and encourage us to explore hidden reasons of university students’ sleep problems.
 
-[10] Lund, Hannah G., B.A, Reider, Brian D., B.A, Whi4ng, Annie B., R.N, and J. R. Prichard, “Sleep Pa>erns and Predictors of Disturbed Sleep in a Large Popula4on of College Students,” _Journal of adolescent health_, vol. 46, no. 2, pp. 124–132, 2010, doi: 10.1016/j.jadohealth.2009.06.016.
+[10] Lund, Hannah G., B.A, Reider, Brian D., B.A, White, Annie B., R.N, and J. R. Prichard, “Sleep Patterns and Predictors of Disturbed Sleep in a Large Population of College Students,” _Journal of adolescent health_, vol. 46, no. 2, pp. 124–132, 2010, doi: 10.1016/j.jadohealth.2009.06.016.
 
-[11] A. P. Metse, P. Eastwood, M. Ree, A. Lopres4, J. J. Sco>, and J. Bowman, “Sleep health of young adults in Western Australia and associa4ons with physical and mental health: A popula4on-level cross-sec4onal study,” _Australian and New Zealand journal of public health_, vol.47, no. 4, pp. 100070–100070, 2023, doi: 10.1016/j.anzjph.2023.100070.
+[11] A. P. Metse, P. Eastwood, M. Ree, A. Loprest, J. J. Sco>, and J. Bowman, “Sleep health of young adults in Western Australia and associations with physical and mental health: A population-level cross-seconal study,” _Australian and New Zealand journal of public health_, vol.47, no. 4, pp. 100070–100070, 2023, doi: 10.1016/j.anzjph.2023.100070.
 
 [12] R. Ba>en, K. Liddiard, A. J. Raynor, C. A. Brown, and M. Stanley, “Cross-sec4onal survey of sleep prac4ces of australian university students,” _Nature and science of sleep_, vol. 12, pp. 39–48,2020, doi: 10.2147/NSS.S221472.
 
