@@ -94,7 +94,7 @@ To give customers flexibility and alleviate tension before bed, we will give the
 
 > Figure 11. The menu of time setting
 
-Users can choose whether to share the related time based on their regular rest schedules. If the status is not shared, it implies "not disturbed," and the user's information is not visible to others. (Figure 12 and 13)
+Users can choose whether to share the related time based on their regular rest schedules.If the status is not shared,it implies "not disturbed," and the user's information is not visible to others. (Figure 12 and 13)
 
 <img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Eva/TS2.png" width=50% height =50%>
 
