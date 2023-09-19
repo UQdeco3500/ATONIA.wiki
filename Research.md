@@ -99,7 +99,7 @@ In summary, these published documents showcase most contemporary Australian univ
 - The sleep affected the focus, productivity and overall mood
 
 **Factors contributed to sleep quality**:
-- Quiet environment
+- Quiet environment
 - No stress
 - Exercise
 - Enough sleep time
