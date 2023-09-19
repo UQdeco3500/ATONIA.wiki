@@ -45,7 +45,7 @@ In summary, these published documents showcase most contemporary Australian univ
 
 [11] A. P. Metse, P. Eastwood, M. Ree, A. Loprest, J. J. Sco>, and J. Bowman, “Sleep health of young adults in Western Australia and associations with physical and mental health: A population-level cross-seconal study,” _Australian and New Zealand journal of public health_, vol.47, no. 4, pp. 100070–100070, 2023, doi: 10.1016/j.anzjph.2023.100070.
 
-[12] R. Ba>en, K. Liddiard, A. J. Raynor, C. A. Brown, and M. Stanley, “Cross-sec4onal survey of sleep prac4ces of australian university students,” _Nature and science of sleep_, vol. 12, pp. 39–48,2020, doi: 10.2147/NSS.S221472.
+[12] R. Ba>en, K. Liddiard, A. J. Raynor, C. A. Brown, and M. Stanley, “Cross-seconal survey of sleep practices of australian university students,” _Nature and science of sleep_, vol. 12, pp. 39–48,2020, doi: 10.2147/NSS.S221472.
 
 ----
 ## Interview ##
