@@ -1,7 +1,7 @@
 # Welcome to our team ATONIA!
 **Team members:** Hsin-Yun Chang, Yanni Chen, Shaun Joe Elapumkal, Yushan Jiang, Ruobing Wang
 
-**Team Domain:** Better sleep for university students
+**Team Domain:** Address university students' bedtime anxiety and stress related to their daily lives and unfinished tasks.
 
 ## Link to Design Process Overview
 wiki link: 
