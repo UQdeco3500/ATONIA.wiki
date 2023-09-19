@@ -12,31 +12,31 @@ To conclude, the papers synthesis argues that addressing sleep problems in unive
 
 ### Reference ###
 ```
-[1] G. Mark, Y. D. of I. Wang, M. Niiya, and S. Reich, “Sleep Debt in Student Life: Online Attention Focus, Facebook, and Mood,” in Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems, in CHI ’16. New York, NY, USA: Association for Computing Machinery, May 2016, pp. 5517–5528. doi: 10.1145/2858036.2858437.
+[1] G. Mark, Y. D. of I. Wang, M. Niiya, and S. Reich, “Sleep Debt in Student Life: Online Attention Focus, Facebook, and Mood,” in _Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems_,_ in CHI ’16_. New York, NY, USA: Association for Computing Machinery, May 2016, pp. 5517–5528. doi: 10.1145/2858036.2858437.
 ```
 ```
-[2] S. Rodgers, B. Maloney, B. Ploderer, and M. Brereton, “Managing stress, sleep and technologies: an exploratory study of Australian university students,” in Proceedings of the 28th Australian Conference on Computer-Human Interaction - OzCHI ’16, Launceston, Tasmania, Australia: ACM Press, 2016, pp. 526–530. doi: 10.1145/3010915.3010961.
+[2] S. Rodgers, B. Maloney, B. Ploderer, and M. Brereton, “Managing stress, sleep and technologies: an exploratory study of Australian university students,” in _Proceedings of the 28th Australian Conference on Computer-Human Interaction - OzCHI ’16_, Launceston, Tasmania, Australia: ACM Press, 2016, pp. 526–530. doi: 10.1145/3010915.3010961.
 ```
 ```
-[3] A. N. Nagele, “Sleep-Mode: On Sleeping With Wearable Technology,” in Proceedings of the Fifteenth International Conference on Tangible, Embedded, and Embodied Interaction, Salzburg Austria: ACM, Feb. 2021, pp. 1–5. doi: 10.1145/3430524.3443689.
+[3] A. N. Nagele, “Sleep-Mode: On Sleeping With Wearable Technology,” in _Proceedings of the Fifteenth International Conference on Tangible, Embedded, and Embodied Interaction_, Salzburg Austria: ACM, Feb. 2021, pp. 1–5. doi: 10.1145/3430524.3443689.
 ```
 ```
-[4] E. K. Choe, S. Consolvo, N. F. Watson, and J. A. Kientz, “Opportunities for computing technologies to support healthy sleep behaviors,” in Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, Vancouver BC Canada: ACM, May 2011, pp. 3053–3062. doi: 10.1145/1978942.1979395.
+[4] E. K. Choe, S. Consolvo, N. F. Watson, and J. A. Kientz, “Opportunities for computing technologies to support healthy sleep behaviors,” in _Proceedings of the SIGCHI Conference on Human Factors in Computing Systems_, Vancouver BC Canada: ACM, May 2011, pp. 3053–3062. doi: 10.1145/1978942.1979395.
 ```
 ```
-[5] R. Ravichandran, S.-W. Sien, S. N. Patel, J. A. Kientz, and L. R. Pina, “Making Sense of Sleep Sensors: How Sleep Sensing Technologies Support and Undermine Sleep Health,” in Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems, Denver Colorado USA: ACM, May 2017, pp. 6864–6875. doi: 10.1145/3025453.3025557.
+[5] R. Ravichandran, S.-W. Sien, S. N. Patel, J. A. Kientz, and L. R. Pina, “Making Sense of Sleep Sensors: How Sleep Sensing Technologies Support and Undermine Sleep Health,” in _Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems_, Denver Colorado USA: ACM, May 2017, pp. 6864–6875. doi: 10.1145/3025453.3025557.
 ```
 ```
-[6] H. Koskimäki, H. Kinnunen, T. Kurppa, and J. Röning, ‘How Do We Sleep: a Case Study of Sleep Duration and Quality Using Data from Oura Ring’, in Proceedings of the 2018 ACM International Joint Conference and 2018 International Symposium on Pervasive and Ubiquitous Computing and Wearable Computers, Singapore Singapore: ACM, Oct. 2018, pp. 714–717. doi: 10.1145/3267305.3267697.
+[6] H. Koskimäki, H. Kinnunen, T. Kurppa, and J. Röning, ‘How Do We Sleep: a Case Study of Sleep Duration and Quality Using Data from Oura Ring’, in _Proceedings of the 2018 ACM International Joint Conference and 2018 International Symposium on Pervasive and Ubiquitous Computing and Wearable Computers_, Singapore Singapore: ACM, Oct. 2018, pp. 714–717. doi: 10.1145/3267305.3267697.
 ```
 ```
-[7] K. Karlgren, B. Brown, and D. McMillan, ‘From Self-Tracking to Sleep-Hacking: Online Collaboration on Changing Sleep’, Proc. ACM Hum.-Comput. Interact., vol. 6, no. CSCW2, pp. 1–26, Nov. 2022, doi: 10.1145/3555630.
+[7] K. Karlgren, B. Brown, and D. McMillan, ‘From Self-Tracking to Sleep-Hacking: Online Collaboration on Changing Sleep’, _Proc. ACM Hum.-Comput. Interact._, vol. 6, no. CSCW2, pp. 1–26, Nov. 2022, doi: 10.1145/3555630.
 ```
 ```
-[8] S. Jeon, A. Paul, S. H. Son, and Y. Eun, ‘Sleep Position Management System for Enhancing Sleep Quality using Wearable Devices’, in Proceedings of the 16th ACM Conference on Embedded Networked Sensor Systems, Shenzhen China: ACM, Nov. 2018, pp. 365–366. doi: 10.1145/3274783.3275185.
+[8] S. Jeon, A. Paul, S. H. Son, and Y. Eun, ‘Sleep Position Management System for Enhancing Sleep Quality using Wearable Devices’, in _Proceedings of the 16th ACM Conference on Embedded Networked Sensor Systems_, Shenzhen China: ACM, Nov. 2018, pp. 365–366. doi: 10.1145/3274783.3275185.
 ```
 ```
-[9] B. J. Himes et al., "The Effect of Beat Frequency Vibration on Sleep Latency and Neural Complexity: A Pilot Study," in IEEE Transactions on Neural Systems and Rehabilitation Engineering, vol. 29, pp. 872-883, 2021, doi: 10.1109/TNSRE.2021.3076983.
+[9] B. J. Himes et al., "The Effect of Beat Frequency Vibration on Sleep Latency and Neural Complexity: A Pilot Study," in _IEEE Transactions on Neural Systems and Rehabilitation Engineering_, vol. 29, pp. 872-883, 2021, doi: 10.1109/TNSRE.2021.3076983.
 ```
 
 ----
