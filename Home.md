@@ -1,6 +1,7 @@
-# Project Name Here
+# Welcome to our team ATONIA!
+**Team members:** Hsin-Yun Chang, Yanni Chen, Shaun Joe Elapumkal, Yushan Jiang, Ruobing Wang
 
-Better sleep for university students
+**Team Domain:** Better sleep for university students
 
 ## Link To Project Proposal
 
