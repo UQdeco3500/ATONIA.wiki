@@ -29,6 +29,9 @@ The main page for the user to start the soothing experience; the user can click 
 <img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Olive/User_1.png" width=20% height =20%>
 <img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Olive/User_2.png" width=20% height =20%>
 
+> Figure 1: The main page of the user's initial sleep record (Turn Off) 
+<br/> Figure 2: The main page of the user's initial sleep record (Turn On) 
+
 ----
 ### Minimal Viable Product ###
 
@@ -37,12 +40,20 @@ Vibrations and white noise are played when the device is positioned in sleep mod
 <img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Olive/Main_1.png" width=20% height =20%>
 <img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Olive/Main_2.png" width=20% height =20%>
 
+> Figure 3: The main page of the user's active the music function (Turn Off) 
+<br/> Figure 4: The main page of the user's active the music function (Turn On) 
+
+
 When the stop button is clicked, the device will prompt the user to confirm whether they want to end the sleep, therefore preventing accidental button presses. After exiting sleep mode, the device will record the number of times the user sleeps to help users earn badges.
 
 <img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Olive/Main_3.png" width=20% height =20%>
 <img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Olive/Main_4.png" width=20% height =20%>
 
+> Figure 5: The page of user feedback <br/> Figure 6: The page of system response 
+
 ----
+
+
 
 
 
