@@ -22,7 +22,9 @@
 ----
 ## Non-functional prototypes ##
 
-
+### Record Sleep ###
+The main page for the user to start the soothing experience; the user can click on the “sleep button” to start the function.
+![](https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Prototype_Olive/Screenshot%202023-09-20%20at%2000.36.36.png)
 
 
 
