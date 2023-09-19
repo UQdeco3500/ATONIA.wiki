@@ -1,4 +1,3 @@
-# Ethical consideration #
 
 ### Ethical disclaimer ### 
 ![](https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Atonia%20-%20Frame_disclaimer.jpg)
