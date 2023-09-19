@@ -15,6 +15,6 @@ https://github.com/UQdeco3500/template/wiki/Design_Process
 
 ## Link to Working Prototype, Promotional Material, and Documentation
 
-Figma: https://www.figma.com/file/UfAdf2CAQzNTYd8TmeVFDn/DECO3500?type=design&node-id=0%3A1&mode=design&t=gnn0sZL15Z5xvOBQ-1
+Figma: https://www.figma.com/file/1XiNG8NtvyOCVESspgLktn/DECO3500?type=design&node-id=0-1&mode=design&t=OQ5Ny6biHNP7vCMb-0
 
 link to relevant links for prototype, promotional material & documentation
