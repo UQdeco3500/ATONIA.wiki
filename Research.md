@@ -90,68 +90,54 @@ In summary, these published documents showcase most contemporary Australian univ
 - Long sleep time
  
 **Main sleep issues**
-- Hard to fall asleep
-- Feel anxious and can’t calm down
-- Can’t get enough sleep
-- Wake up multiple times throughout the night can’t stay sleep
-- Feel exhausted the next day
-- Hard to  maintain consistent sleep schedule
-- The sleep affected the focus, productivity and overall mood
+- **Onset Problems**: `Difficulty in falling asleep due to anxiety.`
+- **Sleep Disruption**: `Insufficient duration and multiple awakenings.`
+- **Daytime Effects**: `Exhaustion, reduced focus, and mood fluctuations.`
+- **Routine Issues**: `Irregular sleep schedules.`
 
 **Factors contributed to sleep quality**:
 - Daily activity (e.g.Exercise,Level of tiredness)
-- Enough sleep time
-- Sleep environment (e.g.Appropriate temperature,Comfortable mattress and pillows,Quiet)
+- Enough sleep time
+- Sleep environment (e.g.Appropriate temperature,Comfortable mattress and pillows,Quiet)
 - Some calm music
- 
+
+  
 **Factors causing sleep issues**: 
-- Stress and anxiety (mainly due to academic index e.g. presentation and exams and deadlines…)
-- Get excited before falling asleep
-- Late exercise
-- Inappropriate room temperature
-- Too much screen time
-- Poor time management
-- Stay up to late
-- Light
-- Caffeine
-- Worry about unfinished tasks or tasks to do tomorrows – keeps user awake when they need to/want to fall asleep
-- Roommate’s different living habits
+- **Mental Strain**: `Stress and anxiety due to academics, deadlines, and tasks.`
+- **Evening Activities**: `Over-excitement, late-night exercise, and screen time.`
+- **Environment**: `Unsuitable room temperature, ambient light, and roommate habits.`
+- **Lifestyle Choices**: `Poor time management, staying up late, and caffeine consumption.`
 
 **Technology**: 
-- Sleep tracker (wearable) – “helpful in monitoring my sleep patterns and identifying areas for improvement”
-- White noise machines – deal with other noise
-- Sleep tracking app – “give me insights about my sleep patterns and helps me adjust my routine.”
-- An mobile / wearable application that can wake you up gently
-- Meditation app - shifting of focus to calm down, and adjusting your breath to a more regular and slower pace.
-- Therapeutic sleep music
-- Thunder, rain, and water sounds (Some stable, consistent sounds)
 
-**Living patterns**: 
-- Live alone – quiet
-- Have their own bedroom/sleep alone
-- Live with partner/roommates - Sometimes it they feel relax, and sometimes it negatively affects sleep (e.g., because of different living habits and noises)
- 
-**Bedroom decoration**: 
-- Visually relaxing – lighting modification
-- Relaxation to the touch – soft pillows, calming posters…
-- Blackout curtains
-- Natural light/sunshine
-- Aurora projection lamp with white noise
-- Bed curtain (blocks out the light)
- 
-**Wanted features**:
-- Record the time user fall asleep and wake up each day, the duration, and then it can create something like a weekly report.
-- Record any unexpected occurrences during sleep, like waking up due to temperature, being disturbed by snoring, getting up at night... and 
+| Type of technology | Description |
+| --- | --- |
+| Monitoring & Insights | **Sleep tracker (wearable)**: `Monitors and identifies improvement areas and Provides insights and routine adjustment suggestions` |
+| Noise Management | **White noise machines**: `Stable, ambient sounds: Thunder, rain, and water` |
+|Wake-up & Relaxation|**Mobile/wearable application**: `Gently wakes users up` <br/> **Meditation app**: `Helps focus and regulate breathing` <br/> **Therapeutic sleep music**: `Aids in relaxation and calmness.`|
 
-**Other features to consider**
-- Check-in feature where users can set their sleep goals for each day, and they can see how you're doing each month
-- Reward mechanisms for motivation
-- Meditation courses
-- Some diet tips
-- White noises
-- Monitoring heart rate and breathing
-- Monitor sleep stages and status
-- Awakening alarms that awake user gently
+
+**Living patterns**:
+- **Goal Setting & Monitoring** : `Daily sleep goal check-ins with monthly progress views`
+- **Motivation & Learning** : `Reward mechanisms for achieving goals - Meditation courses - Dietary tips for better sleep `
+- **Sound & Relaxation**:`White noise options`
+- **Health & Sleep Monitoring** : `Heart rate and breathing tracking - Sleep stage and status monitoring`
+- **Alarms** : `Gentle awakening alarms.`
+
+**Bedroom Decoration**:
+- **Ambiance**: `Lighting adjustments, soft pillows, calming visuals.`
+- **Light Control**: `Blackout curtains, natural lighting, bed curtains.`
+- **Special Features**: `Aurora projection lamp with white noise.`
+
+
+**Desired Features**:
+- **Sleep Tracking**: `Record sleep/wake times, durations, and disruptions for weekly reports.`
+- **Sleep Goal Management**: `Daily goal setting with monthly progress checks.`
+- **Well-being Enhancements**: `Reward mechanisms, meditation, dietary suggestions, white noises.`
+- **Health Monitoring**: `Heart rate, breathing, and sleep phase tracking.`
+- **Alarms**: `Gentle wake-up alarms.`
+
+
 
 ### E. Summary ###
 
