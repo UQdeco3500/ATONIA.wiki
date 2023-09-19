@@ -9,7 +9,7 @@
 **Values**: Comfortability (Having higher sleep quality) / Convenience.
 
 ---
-### Requirements  :
+### Requirements ###
 
 1. **Functional**: 
 
