@@ -142,7 +142,7 @@ To conclude, the papers synthesis argues that addressing sleep problems in unive
 - Record the time user fall asleep and wake up each day, the duration, and then it can create something like a weekly report.
 - Record any unexpected occurrences during sleep, like waking up due to temperature, being disturbed by snoring, getting up at night... and 
 
-**Other activities that can disrupt normal sleep**
+**Other features to consider**
 - Check-in feature where users can set their sleep goals for each day, and they can see how you're doing each month
 - Reward mechanisms for motivation
 - Meditation courses
