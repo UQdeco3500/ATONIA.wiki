@@ -19,6 +19,10 @@
 |**Usability**|- Create a calming ambiance to aid relaxation and promote deep sleep.<br/> - Share their status/recommendation (music) to other users.|
 |**Experiential**|- The device must be designed in a way that makes it easy to approach so that users do not feel overwhelmed by its complexity.<br/> - The device should seamlessly integrate into users' daily lives, providing benefits without added burden.|
 
+----
+## Non-functional prototypes ##
+
+
 
 
 
