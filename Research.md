@@ -155,6 +155,17 @@ To conclude, the papers synthesis argues that addressing sleep problems in unive
 ### E. Summary ###
 In conclusion, students aim for 7-9 hours of restful sleep nightly, defined by instant sleep onset, feeling rejuvenated the next day, and deep, prolonged sleep. However, challenges such as difficulty in falling asleep, anxiety, inconsistent sleep schedules, and disrupted sleep patterns adversely affect their productivity and mood. Factors contributing to these issues encompass academic stress, screen exposure, suboptimal environments, and emotional shifts, among others. Yet, sleep quality can be enhanced through a quiet, stress-free environment, regular exercise, a calming bedtime routine, and a comfortable sleep setting. Technological aids like sleep trackers, meditation apps, and white noise machines have proven beneficial. Living conditions and bedroom ambiance, including noise control and lighting, significantly influence sleep quality. Hence, the design project aims to incorporate features like sleep monitoring, disruptions recording, goal setting, and gentle awakening to cater to these needs and improve students' sleep experiences.
 
+## Observation ##
+https://github.com/UQdeco3500/ATONIA/blob/master/Sleep%20diaries%20(observation).pdf
+
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Observtion/Screenshot%202023-09-19%20at%2015.53.41.png" width=35% height =35%>
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Observtion/Screenshot%202023-09-19%20at%2015.53.51.png" width=35% height =50%>
+
+These sleep diaries are from five university students (N=5) over the course of three days (Total=15 entries). These sleep diaries provide an overview of the activities before bedtime, sleep times, and how individuals felt upon waking up over the course of three days. We discovered through diaries that if university students engage in various relaxing behaviours (such as listening to music, physical exercise and so on) before going to bed, it can improve their sleep quality, help them relieve stress before bed, and give them more energy in the next day.
+
+
+
+
 
 
 
