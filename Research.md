@@ -57,5 +57,19 @@ To conclude, the papers synthesis argues that addressing sleep problems in unive
 > - https://github.com/UQdeco3500/ATONIA/blob/master/Interview%20Script_Yushan.docx
 > - https://github.com/UQdeco3500/ATONIA/blob/master/Interview_Olivia.pdf 
 
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Atonia%20-%20Frame.jpg" >
 
-![](https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Atonia%20-%20Frame%201.jpg)
+### Highlighted findings from the Transcripts ###
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Interview_highlights/Screenshot%202023-09-19%20at%2014.27.28.png" width=25% height=25%>
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Interview_highlights/Screenshot%202023-09-19%20at%2014.27.38.png" width=25% height=25%>
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Interview_highlights/Screenshot%202023-09-19%20at%2014.27.44.png" width=25% height=25%>
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Interview_highlights/Screenshot%202023-09-19%20at%2014.28.11.png" width=25% height=25%>
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Interview_highlights/Screenshot%202023-09-19%20at%2014.28.17.png" width=25% height=25%>
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Interview_highlights/Screenshot%202023-09-19%20at%2014.28.38.png" width=25% height=25%>
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Interview_highlights/Screenshot%202023-09-19%20at%2014.30.10.png" width=25% height=25%>
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Interview_highlights/Screenshot%202023-09-19%20at%2014.30.17.png" width=25% height=25%>
+<img src="https://github.com/UQdeco3500/ATONIA/blob/master/images_wiki/Interview_highlights/Screenshot%202023-09-19%20at%2014.30.24.png" width=25% height=25%>
+
+ 
+
+
