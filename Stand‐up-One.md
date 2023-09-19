@@ -1,12 +1,12 @@
 # Experience Requirements #
 
-**Target users**: University students who have poor sleep quality.
+**Target users**: `University students who have poor sleep quality`
 
-**Other user group**: University students who have poor time management.
+**Other user group**: `University students who have poor time management`
 
-**Problem**: Anxiety and stress before falling asleep due to life and unfinished tasks
+**Problem**: `Anxiety and stress before falling asleep due to life and unfinished tasks`
 
-**Values**: Comfortability (Having higher sleep quality) / Convenience.
+**Values**: `Comfortability (Having higher sleep quality) / Convenience`
 
 ---
 ### Requirements ###
