@@ -4,7 +4,7 @@
 
 ### Ethical implications ###
 
-1. App : 
+1. App (mobile website) : 
 - Invasion of Privacy: Collecting data on when a user sleeps or attempts to sleep might be considered invasive.
 - Over-reliance: Users might become dependent on the app, potentially undermining their natural ability to cope with anxiety and stress.
 
