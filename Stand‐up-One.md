@@ -149,9 +149,21 @@ Familiarize the evaluators with the chosen set of usability heuristics and guide
 
 Ensure the prototype is ready for testing and set up a suitable environment for the evaluation sessions, including any necessary equipment or software.The testing session structures will be discussed aVer the Wed contact of Week 9.
 
+----
 
+## Week 9 Wednesday Stand-up meeting ##
 
+**Key Points**:
 
+During the Week 9 Wed contact, we describe our user research outcomes, user experience requirement, design principles and prototype in Figma to Lorna. Lorna provided two suggestions to us, which were (1) the interface on the smartwatch is too small, which might limit the usability of our design; (2) we need to help our users to create a sleep-friendly environment, rather than force them to fall asleep at a specific time. 
+
+**Outcomes**:
+
+According to these suggestions, we changed our design from a wearable device to a smartphone application and added sensing equipment to contribute to the user's bedroom environment (e.g., we will build a smartlight which emits light of different colours with the music player. Users’ could use their smartphone to control this equipment). In addition, we re-set our working plan and separate tasks to each time member.
+
+Now we are planning to adjust the ethical issues and action plans of our design, do more research about how light improves human’s sleep quality, test the Arduino board and complete the Figma design before the Sunday of Week 9.
+
+----
 
 
 
