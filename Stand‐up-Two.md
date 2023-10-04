@@ -2,37 +2,21 @@
 Figma Link: 
 
 ### Setting and Sign Up
-<img width="300" alt="setting" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/437a952d-8500-44bd-9199-3b45133f90e1">
-<img width="300" alt="logIn" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/4cb326a7-c53e-495b-b491-da4a90ee8937">
-<img width="300" alt="Splash Screen" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/d6853232-ebdc-4314-b16a-0aa93f0fd4e7">
+<img width="250" alt="setting" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/3a0aac37-b304-41fa-b167-c7586ac79e05">
+<img width="250" alt="Splash Screen" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/d394de3a-29bc-438b-b126-380f52e8163f">
+<img width="250" alt="logIn" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/6e5032b4-5a6b-4690-894f-7700fbc4fc52">
+
 
 ### Home Page
-<img width="300" alt="home-1" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/2c26ecef-e612-48fb-9752-2e525596e27c">
-![home-2](https://github.com/UQdeco3500/ATONIA/assets/92308469/faf0cbd2-5ba9-4fae-a698-49bc7b266711)
-![home-3](https://github.com/UQdeco3500/ATONIA/assets/92308469/3312e7da-90a7-42ba-9578-f2c7fafde400)
-![home-4](https://github.com/UQdeco3500/ATONIA/assets/92308469/884896de-4250-4b3f-9f14-81698d3e37a9)
-![home-5](https://github.com/UQdeco3500/ATONIA/assets/92308469/0bda0e0c-bc04-49ba-9ced-ead6f6014735)
-![home-6](https://github.com/UQdeco3500/ATONIA/assets/92308469/939d8745-c43c-4a03-a8bf-512e7a8b8a34)
+
 
 ### Light Adjustment
-![light-1](https://github.com/UQdeco3500/ATONIA/assets/92308469/1716ab3b-fa29-454e-9378-5a9303543d68)
-![light-2](https://github.com/UQdeco3500/ATONIA/assets/92308469/e05cfea8-f2d8-4a0b-b5b7-7fadfa370258)
-![light-3](https://github.com/UQdeco3500/ATONIA/assets/92308469/b0dbd165-febc-4a04-a659-96e76e25ad04)
-![light-4](https://github.com/UQdeco3500/ATONIA/assets/92308469/4ab5d226-ff48-4d4d-a3ad-0991cfef74f7)
+
 
 ### Audio Library
-<img width="300" alt="music-1" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/a21ee901-8f98-4825-b70b-4a1307505049">
-<img width="300" alt="music-2" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/b43ed266-41b6-4d88-a1b5-bd9ba5d34991">
-<img width="300" alt="music-3" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/5c4e3a6a-37a0-4605-9a50-19d618e2acaa">
-<img width="300" alt="music-4" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/4c32bba0-fddd-4fa7-a9c5-809d15ed38a5">
-<img width="300" alt="music-5" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/2194d6ea-8c0a-478f-a928-0683a126eae1">
-<img width="300" alt="music-6" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/17fc14b7-95b1-47d1-8b0a-e376ec14c7b5">
-<img width="300" alt="music-7" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/2b78f1d7-7c98-4cc7-814d-4ba9757856d6">
+
 
 
 ### Friends List
-![friend-1](https://github.com/UQdeco3500/ATONIA/assets/92308469/c5868449-e40f-478a-8f0d-1b626e395907)
-![friend-2](https://github.com/UQdeco3500/ATONIA/assets/92308469/c6a9c83f-91c6-43f0-8398-7af21667762f)
-![friend-3](https://github.com/UQdeco3500/ATONIA/assets/92308469/d2c7c904-9394-492b-9187-235ec18ad7c3)
-![friend-4](https://github.com/UQdeco3500/ATONIA/assets/92308469/5f6ebe9a-39cd-448c-b672-ef37c0b8ed77)
+
 
