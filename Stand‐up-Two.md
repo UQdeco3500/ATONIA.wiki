@@ -9,7 +9,7 @@
 
 ### Home Page
 <img width="250" alt="home-1" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/07428712-d95b-41fe-b7e5-39173953eae4">
-![home-2](https://github.com/UQdeco3500/ATONIA/assets/92308469/5842d87a-8982-4a0d-982f-bfa1a7d9fe1a)
+<img width="250" alt="home-2" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/18e2121d-d6e0-406b-b75d-f1f86cda9cab">
 
 ### Light Adjustment
 
