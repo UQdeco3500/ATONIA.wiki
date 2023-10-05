@@ -11,14 +11,15 @@
 <img width="250" alt="home-1" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/07428712-d95b-41fe-b7e5-39173953eae4">
 <img width="250" alt="home-2" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/home-2.png">
 <img width="250" alt="home-3" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/home-3.png">
-<img width="250" alt="home-1" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/07428712-d95b-41fe-b7e5-39173953eae4">
-<img width="250" alt="home-1" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/07428712-d95b-41fe-b7e5-39173953eae4">
-<img width="250" alt="home-1" src="https://github.com/UQdeco3500/ATONIA/assets/92308469/07428712-d95b-41fe-b7e5-39173953eae4">
+<img width="250" alt="home-4" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/home-4.png">
+<img width="250" alt="home-5" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/home-5.png">
+<img width="250" alt="home-6" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/home-6.png">
 
 ### Light Adjustment
-
-
-![](https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/home-2.png)
+<img width="250" alt="light-1" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/light-1.png">
+<img width="250" alt="light-2" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/light-2.png">
+<img width="250" alt="light-3" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/light-3.png">
+<img width="250" alt="light-4" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/light-4.png">
 
 ### Audio Library
 
