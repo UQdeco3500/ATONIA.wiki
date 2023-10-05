@@ -22,9 +22,22 @@
 <img width="250" alt="light-4" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/light-4.png">
 
 ### Audio Library
-
-
+<img width="250" alt="audio-1" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/music-1.png">
+<img width="250" alt="audio-2" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/music-2.png">
+<img width="250" alt="audio-3" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/music-3.png">
+<img width="250" alt="audio-4" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/music-4.png">
+<img width="250" alt="audio-5" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/music-5.png">
+<img width="250" alt="audio-6" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/music-6.png">
+<img width="250" alt="audio-7" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/music-7.png">
+<img width="250" alt="audio-8" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/music-8.png">
 
 ### Friends List
+<img width="250" alt="friend-1" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/friend-1.png">
+<img width="250" alt="friend-2" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/friend-2.png">
+<img width="250" alt="friend-3" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/friend-3.png">
+<img width="250" alt="friend-4" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/friend-4.png">
+<img width="250" alt="friend-5" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/friend-5.png">
+<img width="250" alt="friend-6" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/friend-6.png">
+<img width="250" alt="friend-7" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/friend-7.png">
 
 
