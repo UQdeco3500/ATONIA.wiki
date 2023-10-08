@@ -1,3 +1,25 @@
+## Academic research ##
+
+In a study conducted by Zhao et al., the effects of red light on sleep quality and endurance performance in Chinese female basketball players were investigated. The research involved a 14-day program of red light treatment and aimed to enhance sleep quality and endurance. The findings demonstrated a positive effect of red-light treatment on sleep quality, showing an increase in melatonin secretion in the pineal gland of the participants. This indicated that red-light treatment could serve as a non-invasive and non-pharmacological therapy to prevent sleep disorders following training [1].
+
+Lee and Kim explored the impact of color light stimulation delivered through LED devices on sleep induction time and anxiety reduction. Their study aimed to identify the most effective color for inducing sleep. The participants were provided with light stimulation of both preferred and non-preferred colors. The results indicated that preferred color light stimulation induced sleep the fastest, activating the parasympathetic nervous system and facilitating sleep induction. This suggests that color light stimulation holds the potential to significantly influence the process of falling asleep [2].
+
+Chen et al. investigated the application of dynamic assisted sleep light from smart mobile devices in enhancing sleep quality. The study highlighted that the right light source, particularly one with a low color temperature, can enhance delta energy during sleep and improve overall sleep quality. Dynamic lighting was found to effectively adjust sleep phases, promote alertness, and generate more delta energy compared to sleeping in the dark. The greater delta wave energy achieved through dynamic sleep light corresponded to a deeper level of sleep, suggesting promising applications for improving sleep using intelligent mobile devices [3].
+
+Kraneburg et al. studied the relationship between the color temperature of illumination in working environments and melatonin production. The study aimed to establish how the color temperature of illumination affected melatonin secretion, especially in the context of night work. They found that illumination with a color temperature of at least 4000 K could suppress melatonin secretion during night work, impacting biorhythms. Additionally, illumination with a color temperature exceeding 3900 K led to a strong suppression of melatonin, highlighting the importance of color temperature in affecting melatonin production and its potential implications for individuals working during the night [4].
+
+### Reference ###
+
+> [1] J. Zhao, Y. Tian, J. Nie, J. Xu, and D. Liu, "Red light and the sleep quality and endurance performance of Chinese female basketball players," Journal of Athletic Training, vol. 47, no. 6, pp. 673–678, 2012, doi: 10.4085/1062-6050-47.6.08.
+
+> [2] S. Lee and D. Kim, "Effect of Color Light Stimulation Using LED on Sleep Induction Time," Journal of Healthcare Engineering, vol. 2017, pp. 6030268–8, 2017, doi: 10.1155/2017/6030268.
+
+> [3] C.-Y. Chen, Y.-K. Wang, and Z.-W. Wang, "Research on the Application of the Dynamic Assisted Sleep Light to Smart Mobile Devices," Applied Sciences, vol. 12, no. 10, p. 5191, 2022, doi: 10.3390/app12105191.
+
+> [4] A. Kraneburg, S. Franke, R. Methling, and B. Griefahn, "Effect of color temperature on melatonin production for illumination of working environments," Applied Ergonomics, vol. 58, pp. 446–453, 2017, doi: 10.1016/j.apergo.2016.08.006.
+
+----
+
 # Non‐functional prototypes 2
 **Figma Link:** https://www.figma.com/file/PaPLk4sOBpqg59qAPd3Bh9/DECO-3500?type=design&node-id=77%3A2518&mode=design&t=E9zYUXWmesv7tW4g-1
 
