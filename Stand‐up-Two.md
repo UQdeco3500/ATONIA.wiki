@@ -138,6 +138,23 @@ Two female university students and one male participant with different levels of
 * Two participants reported being more motivated to take a break on time when receiving a reminder message, while another participant thought the effectiveness of the message would depend on the sender.
 
 ### Music
+**Testing participants:**
+
+Engaged with 3 university students (three females) who are familiar with mobile technologies and had heard white noises and its impact on sleep.
+
+**Tasks** 
+* Play one white noise through using the app
+* Add one music to their personal list
+* Share music with their friends
+
+**Findings:**
+* Users suggested though white noise is a good tool to help them get relax, but they think it would be better if the app could provide more choices.
+* Users didn't encounter any difficulties when they want to play white noise and share it with their friends, ensuring the clearness of UI design and the ease of use and navigation. However they are confused about tap which button to add musics into their personal list and where to see their personal list.
+* One user suggest that combining white noise with guided meditation sessions (audio sessions) might be able to offer a comprehensive relaxation experience. Users can choose from different guided meditations that align with their preferences, enhancing the app's mindfulness offerings.
+* Two users show their concerns about the privacy of sharing function. It is important to show how we will use their data.
+
+
+
 
 
 
