@@ -73,7 +73,7 @@ Facilitate social interaction between different users; in the friend section, be
 <img width="250" alt="friend-6" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/friend-6.png">
 <img width="250" alt="friend-7" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/friend-7.png">
 
-#User Evaluation
+# User Evaluation
 
 
 
