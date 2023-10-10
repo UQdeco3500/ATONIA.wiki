@@ -124,7 +124,8 @@ Engaged with 3 university students, ensuring a mix of familiarity with similar a
 
 ### Friends
 
-**Testing participants:** </br>
+**Testing participants:**
+
 Two female university students and one male participant with different levels of technical knowledge background.
 
 **Tasks:**
