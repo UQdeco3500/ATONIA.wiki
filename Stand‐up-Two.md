@@ -103,28 +103,28 @@ Utilise prototypes to see if users can reduce their anxiety before night and the
 
 
 ## Results & Discussion
-**Main Page**
+### Main Page
 
-**Pre-setting (lighting adjustment)**
-Testing:
+### Pre-setting (lighting adjustment)
+**Testing process:**
 
 Engaged with 3 university students, ensuring a mix of familiarity with similar apps and varying levels of tech proficiency.
 
-Colour Adjustment Findings: 
+**Colour Adjustment Findings:** 
 
 * Users struggled to discover the appropriate options for the light settings during the initial encounter because of its lack of intuitiveness.
 * Users praised the visual feedback as being "satisfying" after the light colour was adjusted.
 * Although the opportunity to customise light colour was valued, there was no direct correlation between it and decreased anxiety.
 
-Music-set Findings:
+**Music-set Findings:**
 
 * Users said adding music was a fairly simple procedure.
 * The personalisation of playlists was well appreciated.
 * A few users were cautious and unaware of how to remove tracks out of concern about accidental removal.
 
-**Friends**
+### Friends
 
-**Music**
+### Music
 
 
 
