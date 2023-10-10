@@ -74,13 +74,16 @@ Facilitate social interaction between different users; in the friend section, be
 <img width="250" alt="friend-7" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/friend-7.png">
 
 # User Evaluation 1
-**Main purpose:** Utilise prototypes to see if users can reduce their anxiety before night and the usability of the UI.
-**Method:**
+## Main purpose
+Utilise prototypes to see if users can reduce their anxiety before night and the usability of the UI.
+
+## Method
 * Think aloud - Users are urged to voice their opinions while exploring the software.
 * Time on task: determines how long it takes a user to complete a specific task or locate a specific piece of information.
 * Observations: Keep an eye on participants' purely natural interactions with the application.
 * Survey - After interacting with the prototype, gain a thorough knowledge of what users believe.
-**Tasks: **
+
+## Tasks
 
 
 
