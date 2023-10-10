@@ -124,6 +124,18 @@ Engaged with 3 university students, ensuring a mix of familiarity with similar a
 
 ### Friends
 
+**Testing participants:**
+Two female university students and one male participant with different levels of technical knowledge background.
+
+**Tasks:**
+* Add one friend.
+* Sending a message to a friend
+
+**Findings:**
+* Each participant successfully accomplished the task in a short amount of time, which indicates the high accessibility of the part of the application.
+* Although users do feel more connected when interacting with their friends; two participants suggested that the connection can be strengthened if they know their friends’ sleep status.
+* Two participants reported being more motivated to take a break on time when receiving a reminder message, while another participant thought the effectiveness of the message would depend on the sender.
+
 ### Music
 
 
