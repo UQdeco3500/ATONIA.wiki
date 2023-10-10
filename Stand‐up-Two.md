@@ -84,6 +84,25 @@ Utilise prototypes to see if users can reduce their anxiety before night and the
 * Survey - After interacting with the prototype, gain a thorough knowledge of what users believe.
 
 ## Tasks
+**Main page (Tester: Shaun)**
+* DIY your modes
+* Check friend’s message
+
+**Pre-setting (Testers: Carrie and Eva)**
+* Change the light colour 
+* Adding/deleting music
+
+**Friend (Tester: Olivia)**
+* Add one friend
+* Sending a message to a friend
+
+**Music (Tester: Yanni)**
+* Play the music
+* Add one music to their personal list
+* Share music with their friends
+
+
+## Results & Discussion
 
 
 
