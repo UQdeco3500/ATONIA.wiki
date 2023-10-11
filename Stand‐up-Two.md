@@ -157,9 +157,9 @@ Engaged with 3 university students (three females) who are familiar with mobile 
 ## Week 11 Wednesday Stand-up meeting ##
 
 **Key Points and Outcomes**:
-* discussing the privacy issue of the sharing function. 
-* Doing more user evaluation once the interactive prototype have been done
-* focusing on both the design of user interface and user experience when we are doing the user testing
+* Discussing the privacy issue of the sharing function. 
+* To do more user evaluations once the interactive prototype have been done
+* Focusing on both the design of user interface and user experience when we are doing the user testing
 
 ----
 
