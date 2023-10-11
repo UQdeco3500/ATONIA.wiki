@@ -152,6 +152,21 @@ Engaged with 3 university students (three females) who are familiar with mobile 
 * Users didn't encounter any difficulties when they want to play white noise and share it with their friends, ensuring the clearness of UI design and the ease of use and navigation. However they are confused about tap which button to add musics into their personal list and where to see their personal list.
 * One user suggest that combining white noise with guided meditation sessions (audio sessions) might be able to offer a comprehensive relaxation experience. Users can choose from different guided meditations that align with their preferences, enhancing the app's mindfulness offerings.
 * Two users show their concerns about the privacy of sharing function. It is important to show how we will use their data.
+----
+
+## Week 11 Wednesday Stand-up meeting ##
+
+**Key Points and Outcomes **:
+* discussing the privacy issue of the sharing function. 
+* Doing more user evaluation once the interactive prototype have been done
+* focusing on both the design of user interface and user experience when we are doing the user testing
+
+----
+
+
+
+
+
 
 
 
