@@ -86,11 +86,3 @@ Engaged with 3 university students (three females) who are familiar with mobile 
 * Two users show their concerns about the privacy of sharing function. It is important to show how we will use their data.
 ----
 
-## Week 11 Wednesday Stand-up meeting ##
-
-**Key Points and Outcomes**:
-* Discussing the privacy issue of the sharing function. 
-* To do more user evaluations once the interactive prototype have been done
-* Focusing on both the design of user interface and user experience when we are doing the user testing
-
-----
