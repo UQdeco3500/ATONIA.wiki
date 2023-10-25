@@ -3,7 +3,7 @@
 
 **Brochure**: [https://github.com/UQdeco3500/ATONIA/blob/7822f7a82e88c3cb2405d640158648e4c33c3e74/promotional material/Brochure.pdf](https://github.com/UQdeco3500/ATONIA/blob/7822f7a82e88c3cb2405d640158648e4c33c3e74/promotional%20material/Brochure.pdf)
 
-**Video**: 
+**Instruction Video**: 
 [[Smart Light Strip]](https://youtu.be/3Oi0JVJNOnM "Smart Light Strip")
 
 ----
