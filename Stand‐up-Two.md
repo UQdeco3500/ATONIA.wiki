@@ -72,6 +72,15 @@ Facilitate social interaction between different users; in the friend section, be
 <img width="250" alt="friend-5" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/friend-5.png">
 <img width="250" alt="friend-6" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/friend-6.png">
 <img width="250" alt="friend-7" src="https://github.com/UQdeco3500/ATONIA/blob/master/Prototype2/friend-7.png">
+----
+## Week 11 Wednesday Stand-up meeting ##
+
+**Key Points and Outcomes**:
+* Discussing the privacy issue of the sharing function. 
+* To do more user evaluations once the interactive prototype have been done
+* Focusing on both the design of user interface and user experience when we are doing the user testing
+
+----
 
 
 
