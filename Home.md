@@ -5,7 +5,7 @@
 
 ## Design Process Overview
 wiki link: 
-https://github.com/UQdeco3500/ATONIA/wiki
+https://github.com/UQdeco3500/ATONIA/wiki/Design-Process-Overview
 
 ## Project Proposal
 
