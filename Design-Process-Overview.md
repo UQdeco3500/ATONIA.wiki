@@ -103,19 +103,20 @@ In the end, we conducted a series of user tests and, based on the feedback we re
 
 ## Prototype (Demo) Link ##
 
-Here is the link to our demo : https://incredible-blini-0d6ddf.netlify.app
+functional prototype (prior to user evaluations): https://drive.google.com/file/d/1TvKwk2aBdIJLmEdbRZtM4bjQJhbq1nNO/view?usp=sharing
+**Here is the link to our demo: https://incredible-blini-0d6ddf.netlify.app**
 
 ----
 
 ## Innovation ##
 
-Regarding innovative elements, the innovation in this multifunctional sleep-enhancing prototype shines through its unique social feature. By facilitating connections with friends, users can not only view their friends' sleep conditions but also send thoughtful reminders to promote healthier sleep habits within their social circle. This emphasis on social connectivity adds a novel dimension to the device, which fosters a supportive sleep community and makes it a standout innovation in the realm of sleep-enhancing technology. There are no similar functions currently available on the market, making this social feature a distinctive and pioneering aspect of the prototype.
+Regarding innovative elements, the innovation in this multifunctional sleep-enhancing prototype shines through its unique social features. By facilitating connections with friends, users can not only view their friends' sleep conditions but also send thoughtful reminders to promote healthier sleep habits within their social circle. This emphasis on social connectivity adds a novel dimension to the device, which fosters a supportive sleep community and makes it a standout innovation in the realm of sleep-enhancing technology. There are no similar functions currently available on the market, making this social feature a distinctive and pioneering aspect of the prototype.
 
 ----
 
 ## Limitation ##
 
-Our current design's most significant limitation is the limited number of user evaluations we have conducted. This restricts our ability to optimize and iterate our user-centered prototype further. Additionally, due to time constraints, we were unable to test our prototype's functionality in a real context (i.e., users' bedrooms) and collect user feedback. Instead, we provided users with scenarios and asked them to imagine based on these text stories. The feedback obtained in this type of testing may differ from what users would experience when using the prototype in their actual bedroom, limiting the practicality of the prototype. Lastly, due to our limited coding skills, we were unable to connect our smart light with the prototype, and during the presentation, we could only simulate how they would operate. If possible, we hope to further refine our prototype in the future and gather more feedback based on real-context usage.
+Our current design's most significant limitation is the limited number of user evaluations we have conducted. This restricts our ability to optimize and iterate our user-centred prototype further. Additionally, due to time constraints, we were unable to test our prototype's functionality in a real context (i.e., users' bedrooms) and collect user feedback. Instead, we provided users with scenarios and asked them to imagine based on these text stories. The feedback obtained in this type of testing may differ from what users would experience when using the prototype in their actual bedroom, limiting the practicality of the prototype. Lastly, due to our limited coding skills, we were unable to connect our smart light with the prototype, and during the presentation, we could only simulate how they would operate. If possible, we hope to further refine our prototype in the future and gather more feedback based on real-context usage.
 
 ----
 
