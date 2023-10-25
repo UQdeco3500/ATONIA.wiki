@@ -104,6 +104,13 @@ Utilise prototypes to see if users can reduce their anxiety before night and the
 
 ## Results & Discussion
 ### Main Page
+Engaged with 2 university students and got feedback regarding some features of navigation and the overall look of the home page design.
+
+**Home Page and Navigation Findings**
+
+* Both users reported app navigation seemed a little constrained due to only having a nav bar. Will find alternative ways to travel throughout the application.
+* The overall layout was deemed to be easy to understand, the 'widget' type layout seemed to promote interaction.
+* 1 user reported that sharing music around night time might increase anxiety. Should work to make the feature useful for those who want it but not intrusive enough that users cannot opt out of it.
 
 ### Pre-setting (lighting adjustment)
 **Testing process:**
