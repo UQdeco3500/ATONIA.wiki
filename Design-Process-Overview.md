@@ -103,8 +103,8 @@ In the end, we conducted a series of user tests and, based on the feedback we re
 
 ## Prototype (Demo) Link ##
 
-functional prototype (prior to user evaluations): https://drive.google.com/file/d/1TvKwk2aBdIJLmEdbRZtM4bjQJhbq1nNO/view?usp=sharing
-**Here is the link to our demo: https://incredible-blini-0d6ddf.netlify.app**
+* functional prototype 1 (prior to user evaluations): https://drive.google.com/file/d/1TvKwk2aBdIJLmEdbRZtM4bjQJhbq1nNO/view?usp=sharing
+* **Here is the link to our demo: https://incredible-blini-0d6ddf.netlify.app**
 
 ----
 
