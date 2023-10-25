@@ -141,9 +141,9 @@ Our current design's most significant limitation is the limited number of user e
 > [3] S. Jalil, S. Rafi, Thomas, K. Moran, and W. Lam, "ChatGPT and Software Testing Education: Promises & Perils," arXiv pre-print server, 2023-03-11 2023, doi: None
 arxiv:2302.03287.
 
-> [4] A. Joyce. "Inclusive Design." Nielsen Norman Group. https://www.nngroup.com/articles/inclusive-design/#:~:text=sense%20of%20belonging.-,Inclusive%20design%20describes%20methodologies%20to%20create%20products%20that%20understand%20and,location%2C%20language%2C%20and%20race. (accessed 25th September)
+> [4] A. Joyce. "Inclusive Design." Nielsen Norman Group. "https://www.nngroup.com/articles/inclusive-design/#:~:text=sense%20of%20belonging.-,Inclusive%20design%20describes%20methodologies%20to%20create%20products%20that%20understand%20and,location%2C%20language%2C%20and%20race. (accessed 25th September)"
 
-> [5] (2011). Strengths-Based versus Deficit-Based Approaches. [Online] Available: https://fromhungertohealth.files.wordpress.com/2016/02/strengthsvsdeficitrb.pdf
+> [5] (2011). Strengths-Based versus Deficit-Based Approaches. [Online] Available: "https://fromhungertohealth.files.wordpress.com/2016/02/strengthsvsdeficitrb.pdf"
 
 
 
