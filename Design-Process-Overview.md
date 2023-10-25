@@ -1,5 +1,4 @@
 # Conference poster & Promotional Material #
-
 **Conference poster**: [https://github.com/UQdeco3500/ATONIA/blob/c913a6ba9f4c55d5f18dcd14559744d5a5dc3503/promotional material/poster.pdf](https://github.com/UQdeco3500/ATONIA/blob/c913a6ba9f4c55d5f18dcd14559744d5a5dc3503/promotional%20material/poster.pdf)
 
 **Brochure**: [https://github.com/UQdeco3500/ATONIA/blob/7822f7a82e88c3cb2405d640158648e4c33c3e74/promotional material/Brochure.pdf](https://github.com/UQdeco3500/ATONIA/blob/7822f7a82e88c3cb2405d640158648e4c33c3e74/promotional%20material/Brochure.pdf)
