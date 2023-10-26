@@ -135,14 +135,6 @@ Our current design's most significant limitation is the limited number of user e
 
 > [1] S. Rodgers, B. Maloney, B. Ploderer, and M. Brereton, “Managing stress, sleep and technologies: an exploratory study of Australian university students,” in Proceedings of the 28th Australian Conference on Computer-Human Interaction - OzCHI ’16, Launceston, Tasmania, Australia: ACM Press, 2016, pp. 526–530. doi: 10.1145/3010915.3010961. 
 
-> [2] K. Stawarz et al., "Co-designing opportunities for Human-Centred Machine Learning in supporting Type 1 diabetes decision-making," (in English), International Journal of Human-Computer Studies, vol. 173, p. 103003, 2023/05/01/ 2023, doi: 10.1016/j.ijhcs.2023.103003.
-
-> [3] S. Jalil, S. Rafi, Thomas, K. Moran, and W. Lam, "ChatGPT and Software Testing Education: Promises & Perils," arXiv pre-print server, 2023-03-11 2023, doi: None
-arxiv:2302.03287.
-
-> [4] A. Joyce. "Inclusive Design." Nielsen Norman Group. "https://www.nngroup.com/articles/inclusive-design/#:~:text=sense%20of%20belonging.-,Inclusive%20design%20describes%20methodologies%20to%20create%20products%20that%20understand%20and,location%2C%20language%2C%20and%20race. (accessed 25th September)"
-
-> [5] (2011). Strengths-Based versus Deficit-Based Approaches. [Online] Available: "https://fromhungertohealth.files.wordpress.com/2016/02/strengthsvsdeficitrb.pdf"
 
 
 
