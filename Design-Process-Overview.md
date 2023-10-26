@@ -102,10 +102,9 @@ Social feature (Adding friends within the application and sending sleep reminder
 In the end, we conducted a series of user tests and, based on the feedback we received during these tests, updated our prototype design. We added a wider variety of white noise options and made the interface for mode adjustment and light adjustment more user-friendly. After completing user evaluations, we began the implementation phase.
 
 ## Prototype (Demo) Link ##
-
+* Here is the link to our demo: https://incredible-blini-0d6ddf.netlify.app**
 * functional prototype 1 (prior to user evaluations): https://drive.google.com/file/d/1TvKwk2aBdIJLmEdbRZtM4bjQJhbq1nNO/view?usp=sharing
-![screenshot](https://drive.google.com/file/d/1a-E512J8IJOmq0SQJAiYN17rlNPd7Jpb/view?usp=drive_link)
-* **Here is the link to our demo: https://incredible-blini-0d6ddf.netlify.app**
+
 
 ----
 
