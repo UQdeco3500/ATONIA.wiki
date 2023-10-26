@@ -6,6 +6,8 @@
 **Instruction Video**: 
 [[Smart Light Strip]](https://youtu.be/3Oi0JVJNOnM "Smart Light Strip")
 
+**Showing how the light strip works in the bedroom**: [[How Light Strip Works]](https://youtube.com/shorts/fSI1KTgIuiM?feature=share "How Light Strip Works")
+
 ----
 # Summary #
 
