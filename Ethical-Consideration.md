@@ -7,6 +7,8 @@
 1. App (mobile website) : 
 - Invasion of Privacy: Collecting data on when a user sleeps or attempts to sleep might be considered invasive.
 - Over-reliance: Users might become dependent on the app, potentially undermining their natural ability to cope with anxiety and stress.
+- Autonomy: Users should have control over the features they use and how their data is utilised. The application should allow users to customise settings, turn off data-sharing features and easily delete their account and data.
+- Minimising harm: This application is designed to help students relax and fall asleep, but it should not encourage unhealthy sleep patterns or dependence. Ethical considerations include promoting healthy sleep practices and discouraging excessive use, which could lead to addiction or sleep disruption.
 
 2. Sleep Time Reminder:
 - Added Stress: Regular reminders might inadvertently add to a user's stress, especially if they’re struggling with insomnia.
