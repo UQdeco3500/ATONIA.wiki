@@ -1,4 +1,4 @@
-# User Evaluations and future plan
+# User Evaluations and Future Plan
 ## Main purpose
 Utilise prototypes to see if users can reduce their anxiety before night and the usability of the UI.
 
