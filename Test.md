@@ -1,4 +1,4 @@
-# User Evaluation 1
+# User Evaluations and future plan
 ## Main purpose
 Utilise prototypes to see if users can reduce their anxiety before night and the usability of the UI.
 
@@ -88,4 +88,9 @@ Engaged with 3 university students (three females) who are familiar with mobile 
 * One user suggest that combining white noise with guided meditation sessions (audio sessions) might be able to offer a comprehensive relaxation experience. Users can choose from different guided meditations that align with their preferences, enhancing the app's mindfulness offerings.
 * Two users show their concerns about the privacy of sharing function. It is important to show how we will use their data.
 ----
+## Future plan
+In addition to the content we mentioned above regarding future improvements, we would like to emphasize two points:
 
+* Just as we mentioned in the "Limitations" section on the Design Process Overview page, our current process for user evaluation involves providing users with specific scenarios and asking them to imagine themselves in a particular context and location (such as imagining themselves in a bedroom) while using our prototype. User feedback obtained in this manner may differ from what can be obtained in the actual context. Therefore, in the future, we plan to conduct user testing related to prototype design in the bedrooms of users during nighttime hours and encourage them to record their thoughts. We believe this will be highly beneficial for the iteration of prototype design.
+
+* Additionally, we have noticed that our design (a smartphone app) has the potential to increase the time users spend on their phones before bedtime, and excessive screen time is a factor that can lead to poor sleep quality. To address this issue, we hope to add audio control in our upcoming optimizations, allowing users to use the app's features without the need to use their phones.
